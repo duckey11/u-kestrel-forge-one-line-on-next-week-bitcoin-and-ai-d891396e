@@ -9,7 +9,7 @@ import os
 SENTENCE = (
     "Bitcoin fell from $59,320 to $50,923 after the NSA said quantum, "
     "so next week AI agents will trade the dip, hedge the dip, and "
-    "charge you $49 a month to watch them do both."
+    "charge you $49 a month to watch them lose both ways."
 )
 
 
